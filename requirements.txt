@@ -1,0 +1,11 @@
+torch
+torchvision
+torchaudio
+transformers
+pandas
+numpy
+matplotlib
+yfinance
+scikit-learn
+scipy
+ipykernel

@@ -1,0 +1,39 @@
+# --- סביבה וירטואלית (חשוב מאוד!) ---
+venv/
+.env
+env/
+ENV/
+
+# --- קבצי פייתון זמניים ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- נתונים (נתונים גדולים לא מעלים לגיט) ---
+data/*.csv
+data/*.parquet
+data/*.json
+# אם יש לך קבצים מעובדים שאתה רוצה לשמור, אל תכלול אותם ב-ignore, 
+# אבל נתוני המקור בדרך כלל נשארים בחוץ.
+
+# --- מודלים מאומנים (קבצים כבדים) ---
+*.pth
+*.pt
+*.pkl
+*.joblib
+models/saved_models/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# --- קבצי מערכת ו-IDE ---
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# --- לוגים ותוצאות ניסויים ---
+logs/
+results/*.png
+results/*.csv
